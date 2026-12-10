@@ -1,11 +1,11 @@
 {
   "ok": true,
   "source": "CoinGecko API",
-  "lastUpdated": "2026-12-09T09:33:03.305Z",
+  "lastUpdated": "2026-12-10T12:54:52.220Z",
   "value": {
-    "priceUsd": 48291,
-    "change24hPct": 0.76489,
-    "change7dPct": -19.3399,
-    "marketCapUsd": 971606206590
+    "priceUsd": 48180,
+    "change24hPct": -2.80713,
+    "change7dPct": -8.679,
+    "marketCapUsd": 969483985534
   }
 }
