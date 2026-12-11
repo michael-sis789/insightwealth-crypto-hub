@@ -13,6 +13,7 @@ export default function EtfFlowPage() {
       <p className="text-sm font-bold uppercase tracking-[0.28em] text-gold">Crypto ETF Flow Tracker</p>
       <h1 className="mt-3 text-4xl font-black text-white">比特幣ETF資金流</h1>
       <p className="mt-3 max-w-3xl leading-7 text-slate-400">追蹤現貨Bitcoin ETF每日流入流出，觀察機構資金需求是否延續。</p>
+      {data.status === "Unavailable" && <p className="mt-4 rounded-lg border border-amber-500/40 bg-amber-500/10 p-4 text-amber-200">目前沒有經核實的 ETF 資金流數據；下方數值暫不可用。</p>}
       <AdSlot slotId="etf-top" format="horizontal" className="mt-8" />
       <section className="mt-8 grid gap-4 md:grid-cols-4">
         {[["Total daily net flow", data.totalDailyNetFlow], ["7-day net flow", data.sevenDayNetFlow], ["30-day net flow", data.thirtyDayNetFlow], ["Streak", data.streak]].map(([label, value]) => (

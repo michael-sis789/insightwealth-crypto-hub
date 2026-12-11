@@ -64,7 +64,8 @@ function dcaOpinion(score, fearValue) {
 
 function summaryFor({ sentiment, price, change24h, etf, score }) {
   const direction = change24h > 0.5 ? "短線偏強" : change24h < -0.5 ? "短線承壓" : "短線震盪";
-  return `今日BTC市場${zhSentiment(sentiment)}，Bull Score為${score}/100。BTC現貨約${money(price)}，24h變化${pct(change24h)}，價格${direction}；ETF資金流顯示${etf.totalDailyNetFlow}，需要觀察是否延續。長期投資者可把重點放在DCA紀律、風險控制與避免追漲殺跌。`;
+  const etfSummary = etf.status === "Unavailable" ? "ETF資金流暫無可核實資料" : `ETF資金流顯示${etf.totalDailyNetFlow}，需要觀察是否延續`;
+  return `今日BTC市場${zhSentiment(sentiment)}，Bull Score為${score}/100。BTC現貨約${money(price)}，24h變化${pct(change24h)}，價格${direction}；${etfSummary}。長期投資者可把重點放在DCA紀律、風險控制與避免追漲殺跌。`;
 }
 
 async function main() {

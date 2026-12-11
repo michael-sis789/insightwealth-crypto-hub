@@ -285,8 +285,8 @@ export async function getBtcDashboardData() {
       status: etf.status as MetricStatus,
       lastUpdated: etf.lastUpdated,
       source: etf.source,
-      updateFrequency: "Updated daily",
-      explanation: `${etf.interpretation} ETF資料不標示為即時，適合作為每日資金方向判斷。`
+      updateFrequency: "Manual update after source verification",
+      explanation: etf.interpretation
     }),
     metric({
       id: "bullScore",
@@ -391,7 +391,7 @@ export async function getBullBearModel() {
       currentValue: etf.totalDailyNetFlow,
       signal: etf.status as MetricStatus,
       score: scoreFromStatus(etf.status as MetricStatus, 15),
-      explanation: "ETF資金流來自每日手動JSON更新，不標示為即時。"
+      explanation: "ETF資金流只在核實來源後更新；暫不可用時不計入模型。"
     },
     {
       indicator: "MVRV",
