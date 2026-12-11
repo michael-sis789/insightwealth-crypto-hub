@@ -1,11 +1,11 @@
 {
   "date": "2026-12-11",
   "marketSentiment": "Bullish",
-  "bullScore": 81,
-  "summary": "今日BTC市場偏多，Bull Score為81/100。BTC現貨約$46,652，24h變化-3.09%，價格短線承壓；ETF資金流顯示+$250M，需要觀察是否延續。長期投資者可把重點放在DCA紀律、風險控制與避免追漲殺跌。",
+  "bullScore": 66,
+  "summary": "今日BTC市場偏多，Bull Score為66/100。BTC現貨約$46,594，24h變化-3.27%，價格短線承壓；ETF資金流暫無可核實資料。長期投資者可把重點放在DCA紀律、風險控制與避免追漲殺跌。",
   "news": [
     {
-      "headline": "BTC現貨約$46,652，24h變化-3.09%",
+      "headline": "BTC現貨約$46,594，24h變化-3.27%",
       "source": "CoinGecko API",
       "summary": "BTC 7日變化為-8.55%。短線價格只是一個溫度計，長期投資者更應觀察是否配合ETF資金流與市場情緒改善。",
       "whyItMatters": "價格是最直接的市場訊號，但單獨使用容易追漲殺跌，必須和情緒、資金流與槓桿資料一起看。",
@@ -23,11 +23,11 @@
       "altcoinImpact": "分化"
     },
     {
-      "headline": "Bitcoin ETF日淨流：+$250M",
-      "source": "Manual JSON update - ETF issuers / Farside-style daily table",
-      "summary": "今日ETF淨流入為正，代表機構資金需求改善，對BTC屬於短期利多。但仍需觀察是否延續到7日與30日周期。 目前ETF資料標示為每日更新，不當作即時交易訊號。",
+      "headline": "Bitcoin ETF日淨流：N/A",
+      "source": "No verified ETF flow source configured",
+      "summary": "ETF資金流暫無可核實資料，本站不提供當日資金流判斷。 目前ETF資料標示為每日更新，不當作即時交易訊號。",
       "whyItMatters": "ETF資金流是本輪BTC需求端的重要觀察點，能反映機構資金是否持續進場。",
-      "btcImpact": "偏多",
+      "btcImpact": "中性",
       "ethImpact": "中性",
       "altcoinImpact": "間接影響風險偏好"
     },
@@ -50,5 +50,5 @@
       "altcoinImpact": "間接參考"
     }
   ],
-  "dcaOpinion": "今日市場分數偏多，但長期BTC投資者不應因單日分數提高而追高。較合理的做法是維持原本定投節奏，若短線漲幅過快，可把追加資金拆分到多次執行。投資靠紀律，不靠運氣；財富靠堅持，不靠奇蹟。"
+  "dcaOpinion": "今日市場沒有給出極端訊號，較適合維持固定DCA與風險管理。不要因短線波動恐慌賣出，也不要因反彈追高；長期BTC配置重點仍是紀律、現金流與倉位控制。"
 }
