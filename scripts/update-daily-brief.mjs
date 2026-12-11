@@ -116,9 +116,9 @@ async function main() {
         altcoinImpact: fearValue !== null && fearValue >= 75 ? "波動風險上升" : "分化"
       },
       {
-        headline: `Bitcoin ETF日淨流：${etf.totalDailyNetFlow}`,
+        headline: `Bitcoin ETF最近已核實交易日（${etf.lastUpdated}）淨流：${etf.totalDailyNetFlow}`,
         source: etf.source ?? "Manual ETF JSON",
-        summary: `${etf.interpretation} 目前ETF資料標示為每日更新，不當作即時交易訊號。`,
+        summary: `${etf.interpretation} 交易日資料每日核對，不當作即時交易訊號。`,
         whyItMatters: "ETF資金流是本輪BTC需求端的重要觀察點，能反映機構資金是否持續進場。",
         btcImpact: etf.status === "Bullish" ? "偏多" : etf.status === "Bearish" ? "偏空" : "中性",
         ethImpact: "中性",

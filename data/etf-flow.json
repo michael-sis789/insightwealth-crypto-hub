@@ -1,54 +1,56 @@
 {
-  "lastUpdated": "Not verified",
-  "source": "No verified ETF flow source configured",
-  "status": "Unavailable",
-  "totalDailyNetFlow": "N/A",
-  "sevenDayNetFlow": "N/A",
-  "thirtyDayNetFlow": "N/A",
-  "streak": "N/A",
-  "interpretation": "ETF資金流暫無可核實資料，本站不提供當日資金流判斷。",
+  "lastUpdated": "2026-12-10",
+  "source": "Farside-derived fund table (Hold My Bitcoin), cross-checked with Bitcoin Almanack finalized history",
+  "sourceUrl": "https://holdmybitcoin.com/etf-flows/",
+  "secondarySourceUrl": "https://bitcoinalmanack.com/etfs/bitcoin-etf-flow-tracker/",
+  "status": "Bearish",
+  "totalDailyNetFlow": "-$40.8M",
+  "sevenDayNetFlow": "-$292.6M",
+  "thirtyDayNetFlow": "-$7436.6M",
+  "streak": "1個交易日連續淨流出",
+  "interpretation": "2026-12-10 最近一個已核實美國交易日的ETF淨流量為-$40.8M。資金流可修訂，並非即時行情或投資建議。",
   "funds": [
     {
       "ticker": "IBIT",
       "issuer": "BlackRock",
-      "dailyFlow": "N/A",
+      "dailyFlow": "+$40.8M",
       "totalAum": "N/A",
-      "status": "Unavailable"
+      "status": "Bullish"
     },
     {
       "ticker": "FBTC",
       "issuer": "Fidelity",
-      "dailyFlow": "N/A",
+      "dailyFlow": "-$41.2M",
       "totalAum": "N/A",
-      "status": "Unavailable"
+      "status": "Bearish"
     },
     {
       "ticker": "ARKB",
-      "issuer": "Ark",
-      "dailyFlow": "N/A",
+      "issuer": "ARK 21Shares",
+      "dailyFlow": "$0.0M",
       "totalAum": "N/A",
-      "status": "Unavailable"
+      "status": "Neutral"
     },
     {
       "ticker": "BITB",
       "issuer": "Bitwise",
-      "dailyFlow": "N/A",
+      "dailyFlow": "-$8.7M",
       "totalAum": "N/A",
-      "status": "Unavailable"
+      "status": "Bearish"
     },
     {
       "ticker": "GBTC",
       "issuer": "Grayscale",
-      "dailyFlow": "N/A",
+      "dailyFlow": "-$31.3M",
       "totalAum": "N/A",
-      "status": "Unavailable"
+      "status": "Bearish"
     },
     {
       "ticker": "Others",
       "issuer": "其他發行商",
-      "dailyFlow": "N/A",
+      "dailyFlow": "-$0.4M",
       "totalAum": "N/A",
-      "status": "Unavailable"
+      "status": "Bearish"
     }
   ]
 }

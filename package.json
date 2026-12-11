@@ -10,6 +10,7 @@
     "deploy:cloudflare": "opennextjs-cloudflare build && wrangler deploy",
     "start": "next start",
     "lint": "eslint app components lib scripts next.config.ts",
+    "test:etf": "node --test tests/update-etf.test.mjs",
     "update:etf": "node scripts/update-etf.mjs",
     "update:events": "node scripts/update-events.mjs",
     "update:onchain": "node scripts/update-onchain.mjs",
@@ -22,6 +23,7 @@
   "dependencies": {
     "@next/third-parties": "^15.5.29",
     "@opennextjs/cloudflare": "^1.21.0",
+    "cheerio": "^1.2.0",
     "clsx": "^2.1.1",
     "date-fns": "^4.1.0",
     "lucide-react": "^0.468.0",

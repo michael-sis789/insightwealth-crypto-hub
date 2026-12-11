@@ -285,7 +285,8 @@ export async function getBtcDashboardData() {
       status: etf.status as MetricStatus,
       lastUpdated: etf.lastUpdated,
       source: etf.source,
-      updateFrequency: "Manual update after source verification",
+      sourceUrl: etf.sourceUrl,
+      updateFrequency: etf.status === "Unavailable" ? "Waiting for verified session" : "After each finalized US trading session",
       explanation: etf.interpretation
     }),
     metric({

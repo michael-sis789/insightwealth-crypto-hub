@@ -14,9 +14,10 @@ export default function EtfFlowPage() {
       <h1 className="mt-3 text-4xl font-black text-white">比特幣ETF資金流</h1>
       <p className="mt-3 max-w-3xl leading-7 text-slate-400">追蹤現貨Bitcoin ETF每日流入流出，觀察機構資金需求是否延續。</p>
       {data.status === "Unavailable" && <p className="mt-4 rounded-lg border border-amber-500/40 bg-amber-500/10 p-4 text-amber-200">目前沒有經核實的 ETF 資金流數據；下方數值暫不可用。</p>}
+      {data.status !== "Unavailable" && <p className="mt-4 text-sm text-slate-400">最新已核實美國交易日：{data.lastUpdated}。數據由 <a className="text-gold underline" href={data.sourceUrl}>Hold My Bitcoin</a> 提供，並與 <a className="text-gold underline" href={data.secondarySourceUrl}>Bitcoin Almanack</a> 核對；兩者均依據 Farside Investors 資料。</p>}
       <AdSlot slotId="etf-top" format="horizontal" className="mt-8" />
       <section className="mt-8 grid gap-4 md:grid-cols-4">
-        {[["Total daily net flow", data.totalDailyNetFlow], ["7-day net flow", data.sevenDayNetFlow], ["30-day net flow", data.thirtyDayNetFlow], ["Streak", data.streak]].map(([label, value]) => (
+        {[["Latest session net flow", data.totalDailyNetFlow], ["7-session net flow", data.sevenDayNetFlow], ["30-session net flow", data.thirtyDayNetFlow], ["Streak", data.streak]].map(([label, value]) => (
           <div key={label} className="premium-card rounded-lg p-5"><p className="text-sm text-slate-400">{label}</p><p className="mt-2 text-2xl font-bold text-white">{value}</p></div>
         ))}
       </section>
@@ -33,7 +34,7 @@ export default function EtfFlowPage() {
         "對DCA投資者來說，ETF資金流可以幫助判斷是否提高或降低定投節奏。連續流入配合中性估值，屬於較健康環境；極度貪婪配合高槓桿，則不宜追高。投資靠紀律，不靠運氣；財富靠堅持，不靠奇蹟。"
       ]} />
       <AdSlot slotId="etf-bottom" format="horizontal" className="mt-10" />
-      <p className="mt-6 text-sm text-slate-500">資料目前由 `data/etf-flow.json` 手動更新，未來可接入SoSoValue或Farside風格API。</p>
+      <p className="mt-6 text-sm text-slate-500">交易日資料每日自公開來源核對後更新；未完成或來源不一致時顯示暫不可用。AUM 未接入可核實來源，故顯示 N/A。</p>
     </div>
   );
 }
