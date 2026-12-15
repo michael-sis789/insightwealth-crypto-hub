@@ -18,9 +18,13 @@ test("accepts a reconciled, finalized session and computes trading-session total
   assert.equal(data.funds.find((f) => f.ticker === "Others").dailyFlow, "-$0.4M");
 });
 
-test("rejects incomplete fund values and totals that do not reconcile", () => {
-  assert.throws(() => parseFunds(fundHtml().replace("<td>5.5</td>", "<td>-</td>")), /invalid ETF amount/);
+test("skips a preliminary session and rejects totals that do not reconcile", () => {
+  const preliminary = "<tr><td>11 Dec 2026</td>" + tickers.map(() => "<td>–</td>").join("") + "<td>0.0</td></tr>";
+  const rows = parseFunds(fundHtml().replace("<tbody>", "<tbody>" + preliminary));
+  assert.equal(rows[0].date, "2026-12-10");
+  assert.equal(rows.length, 1);
   assert.throws(() => parseFunds(fundHtml("41.9")), /total mismatch/);
+  assert.throws(() => parseFunds(fundHtml().replace("<td>5.5</td>", "<td>unknown</td>")), /invalid ETF amount/);
 });
 
 test("rejects provider disagreement and stale sessions", () => {

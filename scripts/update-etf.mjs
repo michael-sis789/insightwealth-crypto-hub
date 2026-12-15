@@ -29,15 +29,19 @@ export function parseFunds(html) {
   const table = $("table").filter((_, el) => $(el).find("thead th").first().text().trim() === "Date").first();
   const headers = table.find("thead th").map((_, el) => $(el).text().trim()).get();
   if (headers.join("|") !== ["Date", ...TICKERS, "Total"].join("|")) throw new Error("ETF fund table headers changed");
-  const rows = table.find("tbody tr").map((_, el) => {
+  const rows = [];
+  table.find("tbody tr").each((_, el) => {
     const cells = $(el).find("td").map((_, cell) => $(cell).text().trim()).get();
     if (cells.length !== headers.length) throw new Error("Incomplete ETF fund row");
+    // A new US session can appear before every issuer has reported. Keep the
+    // previous complete session until both sources agree on the new one.
+    if (cells.slice(1).some((value) => /^[–—-]$/.test(value))) return;
     const funds = Object.fromEntries(TICKERS.map((ticker, i) => [ticker, amount(cells[i + 1])]));
     const total = amount(cells.at(-1));
     const sum = Object.values(funds).reduce((a, b) => a + b, 0);
     if (Math.abs(sum - total) > 0.25) throw new Error("ETF fund total mismatch for " + cells[0]);
-    return { date: dateIso(cells[0]), funds, total };
-  }).get();
+    rows.push({ date: dateIso(cells[0]), funds, total });
+  });
   if (!rows.length) throw new Error("No ETF fund rows found");
   return rows;
 }
@@ -58,15 +62,18 @@ export function parseHistory(html) {
 }
 
 export function buildEtfData(fundRows, history, now = new Date()) {
-  const latest = fundRows[0];
   if (fundRows.some((row, i) => i && row.date >= fundRows[i - 1].date)) throw new Error("ETF fund rows are not newest first");
-  if (latest.date !== history[0].date || Math.abs(latest.total - history[0].total) > 0.15) throw new Error("ETF providers disagree on latest finalized session");
+  const historyIndex = history.findIndex((row) => fundRows.some((fund) => fund.date === row.date));
+  if (historyIndex < 0) throw new Error("No finalized ETF session common to both sources");
+  const latest = fundRows.find((row) => row.date === history[historyIndex].date);
+  if (Math.abs(latest.total - history[historyIndex].total) > 0.15) throw new Error("ETF providers disagree on latest finalized session");
   const ageDays = (Date.parse(now.toISOString().slice(0, 10) + "T00:00:00Z") - Date.parse(latest.date + "T00:00:00Z")) / 86400000;
   if (ageDays < 0 || ageDays > 4) throw new Error("ETF session is stale: " + latest.date);
-  const rollup = (count) => Math.round(history.slice(0, count).reduce((sum, row) => sum + row.total, 0) * 10) / 10;
+  const verifiedHistory = history.slice(historyIndex);
+  const rollup = (count) => verifiedHistory.length < count ? "N/A" : money(Math.round(verifiedHistory.slice(0, count).reduce((sum, row) => sum + row.total, 0) * 10) / 10);
   const direction = Math.sign(latest.total);
   let streak = 0;
-  for (const row of history) {
+  for (const row of verifiedHistory) {
     if (Math.sign(row.total) !== direction || direction === 0) break;
     streak++;
   }
@@ -81,8 +88,8 @@ export function buildEtfData(fundRows, history, now = new Date()) {
     secondarySourceUrl: HISTORY_URL,
     status: signal(latest.total),
     totalDailyNetFlow: money(latest.total),
-    sevenDayNetFlow: money(rollup(7)),
-    thirtyDayNetFlow: money(rollup(30)),
+    sevenDayNetFlow: rollup(7),
+    thirtyDayNetFlow: rollup(30),
     streak: direction === 0 ? "無連續方向" : streak + "個交易日連續淨" + (direction > 0 ? "流入" : "流出"),
     interpretation: latest.date + " 最近一個已核實美國交易日的ETF淨流量為" + money(latest.total) + "。資金流可修訂，並非即時行情或投資建議。",
     funds
