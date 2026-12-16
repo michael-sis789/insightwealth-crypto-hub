@@ -1,56 +1,56 @@
 {
-  "lastUpdated": "2026-12-11",
-  "source": "Farside-derived fund table (Hold My Bitcoin), cross-checked with Bitcoin Almanack finalized history",
+  "lastUpdated": "Not verified",
+  "source": "ETF data unavailable: ETF session is stale: 2026-12-11",
   "sourceUrl": "https://holdmybitcoin.com/etf-flows/",
   "secondarySourceUrl": "https://bitcoinalmanack.com/etfs/bitcoin-etf-flow-tracker/",
-  "status": "Bearish",
-  "totalDailyNetFlow": "-$197.2M",
-  "sevenDayNetFlow": "-$680.0M",
-  "thirtyDayNetFlow": "-$7651.0M",
-  "streak": "2個交易日連續淨流出",
-  "interpretation": "2026-12-11 最近一個已核實美國交易日的ETF淨流量為-$197.2M。資金流可修訂，並非即時行情或投資建議。",
+  "status": "Unavailable",
+  "totalDailyNetFlow": "N/A",
+  "sevenDayNetFlow": "N/A",
+  "thirtyDayNetFlow": "N/A",
+  "streak": "N/A",
+  "interpretation": "ETF資金流暫無可核實的完整交易日資料，本站不提供當日資金流判斷。",
   "funds": [
     {
       "ticker": "IBIT",
       "issuer": "BlackRock",
-      "dailyFlow": "-$75.8M",
+      "dailyFlow": "N/A",
       "totalAum": "N/A",
-      "status": "Bearish"
+      "status": "Unavailable"
     },
     {
       "ticker": "FBTC",
       "issuer": "Fidelity",
-      "dailyFlow": "-$121.4M",
+      "dailyFlow": "N/A",
       "totalAum": "N/A",
-      "status": "Bearish"
+      "status": "Unavailable"
     },
     {
       "ticker": "ARKB",
       "issuer": "ARK 21Shares",
-      "dailyFlow": "$0.0M",
+      "dailyFlow": "N/A",
       "totalAum": "N/A",
-      "status": "Neutral"
+      "status": "Unavailable"
     },
     {
       "ticker": "BITB",
       "issuer": "Bitwise",
-      "dailyFlow": "$0.0M",
+      "dailyFlow": "N/A",
       "totalAum": "N/A",
-      "status": "Neutral"
+      "status": "Unavailable"
     },
     {
       "ticker": "GBTC",
       "issuer": "Grayscale",
-      "dailyFlow": "$0.0M",
+      "dailyFlow": "N/A",
       "totalAum": "N/A",
-      "status": "Neutral"
+      "status": "Unavailable"
     },
     {
       "ticker": "Others",
       "issuer": "其他發行商",
-      "dailyFlow": "$0.0M",
+      "dailyFlow": "N/A",
       "totalAum": "N/A",
-      "status": "Neutral"
+      "status": "Unavailable"
     }
   ]
 }
