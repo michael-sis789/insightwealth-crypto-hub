@@ -4,10 +4,10 @@ import { fileURLToPath } from "node:url";
 import { load } from "cheerio";
 
 const FUNDS_URL = "https://holdmybitcoin.com/etf-flows/";
-const HISTORY_URL = "https://bitcoinalmanack.com/etfs/bitcoin-etf-flow-tracker/";
+const HISTORY_URL = "https://marketmood.lobbykit.net/spot-etf-flows/";
 const FILE = path.join(process.cwd(), "data", "etf-flow.json");
-const TICKERS = ["IBIT", "FBTC", "BITB", "ARKB", "BTCO", "EZBC", "BRRR", "HODL", "BTCW", "MSBT", "GBTC", "BTC"];
-const DISPLAY_TICKERS = ["IBIT", "FBTC", "ARKB", "BITB", "GBTC"];
+const TICKERS = ["IBIT", "FBTC", "BITB", "TBIT", "BTCO", "EZBC", "BRRR", "HODL", "BTCW", "MSBT", "GBTC", "BTC"];
+const DISPLAY_TICKERS = ["IBIT", "FBTC", "TBIT", "BITB", "GBTC"];
 
 function dateIso(value) {
   const time = Date.parse(value.trim() + " 00:00:00 GMT");
@@ -48,7 +48,7 @@ export function parseFunds(html) {
 
 export function parseHistory(html) {
   const $ = load(html);
-  const table = $("table[data-static-history]");
+  const table = $("table").filter((_, el) => $(el).find("thead th").map((_, th) => $(th).text().trim()).get().join("|") === "Date|Net flow").first();
   if (table.length !== 1) throw new Error("Finalized ETF history table missing");
   const rows = table.find("tbody tr").map((_, el) => {
     const cells = $(el).find("td").map((_, cell) => $(cell).text().trim()).get();
@@ -78,12 +78,12 @@ export function buildEtfData(fundRows, history, now = new Date()) {
     streak++;
   }
   const others = TICKERS.filter((ticker) => !DISPLAY_TICKERS.includes(ticker)).reduce((sum, ticker) => sum + latest.funds[ticker], 0);
-  const issuers = { IBIT: "BlackRock", FBTC: "Fidelity", ARKB: "ARK 21Shares", BITB: "Bitwise", GBTC: "Grayscale" };
+  const issuers = { IBIT: "BlackRock", FBTC: "Fidelity", TBIT: "21Shares", BITB: "Bitwise", GBTC: "Grayscale" };
   const funds = DISPLAY_TICKERS.map((ticker) => ({ ticker, issuer: issuers[ticker], dailyFlow: money(latest.funds[ticker]), totalAum: "N/A", status: signal(latest.funds[ticker]) }));
   funds.push({ ticker: "Others", issuer: "其他發行商", dailyFlow: money(others), totalAum: "N/A", status: signal(others) });
   return {
     lastUpdated: latest.date,
-    source: "Farside-derived fund table (Hold My Bitcoin), cross-checked with Bitcoin Almanack finalized history",
+    source: "Farside-derived fund table (Hold My Bitcoin), cross-checked with Market Mood history",
     sourceUrl: FUNDS_URL,
     secondarySourceUrl: HISTORY_URL,
     status: signal(latest.total),

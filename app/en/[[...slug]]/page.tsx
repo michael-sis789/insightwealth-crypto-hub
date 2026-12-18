@@ -49,7 +49,7 @@ const pageCopy: Record<string, { title: string; description: string; heading: st
     ]
   },
   "/crypto-etf-flow": {
-    title: "Bitcoin ETF Flow Tracker - IBIT, FBTC, ARKB, BITB and GBTC",
+    title: "Bitcoin ETF Flow Tracker - IBIT, FBTC, TBIT, BITB and GBTC",
     description: "Track daily and weekly Bitcoin ETF flows with issuer-level tables, interpretation and source labels.",
     heading: "Bitcoin ETF Flow Tracker",
     intro: "ETF flow is an important institutional demand signal for Bitcoin. This page separates daily flow, weekly flow, AUM and interpretation without pretending the data is real time.",

@@ -13,7 +13,7 @@ export const dynamic = "force-dynamic";
 
 const tools = [
   { href: "/btc-dca-calculator", title: "BTC DCA Calculator", icon: Calculator, text: "測算長期定投BTC的投入、收益、回撤與風險。" },
-  { href: "/bitcoin-etf-flow", title: "Bitcoin ETF Flow", icon: LineChart, text: "追蹤IBIT、FBTC、ARKB、BITB、GBTC等ETF流向。" },
+  { href: "/bitcoin-etf-flow", title: "Bitcoin ETF Flow", icon: LineChart, text: "追蹤IBIT、FBTC、TBIT、BITB、GBTC等ETF流向。" },
   { href: "/btc-bull-bear-indicator", title: "Bull Bear Indicator", icon: BarChart3, text: "用價格、情緒、ETF、鏈上與槓桿資料形成0-100分模型。" },
   { href: "/bitcoin-fear-greed-index", title: "Fear & Greed Index", icon: CalendarDays, text: "判斷市場恐懼、貪婪與DCA節奏。" }
 ];

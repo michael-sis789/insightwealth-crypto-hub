@@ -489,7 +489,7 @@ export const seoPages: SeoPage[] = [
     legacyHref: "/crypto-etf-flow",
     zh: {
       title: "Bitcoin ETF Flow - 比特幣ETF資金流追蹤",
-      description: "追蹤Bitcoin ETF flow，包括IBIT、FBTC、ARKB、BITB、GBTC與總淨流入，理解機構資金對BTC需求的影響。",
+      description: "追蹤Bitcoin ETF flow，包括IBIT、FBTC、TBIT、BITB、GBTC與總淨流入，理解機構資金對BTC需求的影響。",
       h1: "Bitcoin ETF Flow 比特幣ETF資金流",
       summary: "ETF Flow是本輪BTC市場最重要的需求端指標之一。本頁說明如何解讀日淨流入、7日趨勢、30日趨勢與資金連續性。",
       lastUpdated: "2026-07-09",
@@ -503,12 +503,12 @@ export const seoPages: SeoPage[] = [
       faq: [
         { q: "ETF Flow是即時資料嗎？", a: "不是。本站清楚標示為每日更新，不把它當成即時交易資料。" },
         { q: "正流入一定利多嗎？", a: "通常偏利多，但仍需看價格、情緒與連續性。" },
-        { q: "哪些ETF最重要？", a: "IBIT、FBTC、ARKB、BITB與GBTC是主要觀察對象。" }
+        { q: "哪些ETF最重要？", a: "IBIT、FBTC、TBIT、BITB與GBTC是主要觀察對象。" }
       ]
     },
     en: {
       title: "Bitcoin ETF Flow - BTC ETF Inflow and Outflow Tracker",
-      description: "Track Bitcoin ETF flow across IBIT, FBTC, ARKB, BITB, GBTC and total net flow to understand institutional BTC demand.",
+      description: "Track Bitcoin ETF flow across IBIT, FBTC, TBIT, BITB, GBTC and total net flow to understand institutional BTC demand.",
       h1: "Bitcoin ETF Flow",
       summary: "ETF flow is one of the most important demand-side indicators in the current Bitcoin cycle. This page explains daily flow, 7-day trend, 30-day trend and streaks.",
       lastUpdated: "2026-07-09",
@@ -522,7 +522,7 @@ export const seoPages: SeoPage[] = [
       faq: [
         { q: "Is ETF flow real time?", a: "No. This site labels it as daily updated and does not present it as live trading data." },
         { q: "Is positive inflow always bullish?", a: "Usually it is constructive, but price, sentiment and persistence still matter." },
-        { q: "Which ETFs matter most?", a: "IBIT, FBTC, ARKB, BITB and GBTC are the main funds to monitor." }
+        { q: "Which ETFs matter most?", a: "IBIT, FBTC, TBIT, BITB and GBTC are the main funds to monitor." }
       ]
     }
   },
