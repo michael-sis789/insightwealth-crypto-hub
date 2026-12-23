@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "marketSentiment": "Bullish",
-  "bullScore": 93,
-  "summary": "今日BTC市場偏多，Bull Score為93/100。BTC現貨約$0，24h變化+0.00%，價格短線震盪；ETF資金流顯示+$12.6M，需要觀察是否延續。長期投資者可把重點放在DCA紀律、風險控制與避免追漲殺跌。",
+  "bullScore": 90,
+  "summary": "今日BTC市場偏多，Bull Score為90/100。BTC現貨約$47,256，24h變化+3.53%，價格短線偏強；ETF資金流暫無可核實資料。長期投資者可把重點放在DCA紀律、風險控制與避免追漲殺跌。",
   "news": [
     {
-      "headline": "BTC現貨約$0，24h變化+0.00%",
-      "source": "CoinGecko / Binance",
-      "summary": "BTC 7日變化為+0.00%。短線價格只是一個溫度計，長期投資者更應觀察是否配合ETF資金流與市場情緒改善。",
+      "headline": "BTC現貨約$47,256，24h變化+3.53%",
+      "source": "CoinGecko API",
+      "summary": "BTC 7日變化為+4.90%。短線價格只是一個溫度計，長期投資者更應觀察是否配合ETF資金流與市場情緒改善。",
       "whyItMatters": "價格是最直接的市場訊號，但單獨使用容易追漲殺跌，必須和情緒、資金流與槓桿資料一起看。",
-      "btcImpact": "中性",
+      "btcImpact": "中性偏多",
       "ethImpact": "中性",
       "altcoinImpact": "分化"
     },
     {
-      "headline": "Fear & Greed為12，分類：Extreme Fear",
+      "headline": "Fear & Greed為10，分類：Extreme Fear",
       "source": "Alternative.me Fear & Greed API",
       "summary": "市場處於恐慌區，長期投資者可更重視分批與現金流管理。",
       "whyItMatters": "情緒指標可以幫助投資者避免在極端恐慌或極端貪婪時做出衝動決策。",
@@ -23,11 +23,11 @@
       "altcoinImpact": "分化"
     },
     {
-      "headline": "Bitcoin ETF最近已核實交易日（2026-12-18）淨流：+$12.6M",
-      "source": "Farside-derived fund table (Hold My Bitcoin), cross-checked with Market Mood history",
-      "summary": "2026-12-18 最近一個已核實美國交易日的ETF淨流量為+$12.6M。資金流可修訂，並非即時行情或投資建議。 交易日資料每日核對，不當作即時交易訊號。",
+      "headline": "Bitcoin ETF最近已核實交易日（Not verified）淨流：N/A",
+      "source": "ETF data unavailable: ETF session is stale: 2026-12-18",
+      "summary": "ETF資金流暫無可核實的完整交易日資料，本站不提供當日資金流判斷。 交易日資料每日核對，不當作即時交易訊號。",
       "whyItMatters": "ETF資金流是本輪BTC需求端的重要觀察點，能反映機構資金是否持續進場。",
-      "btcImpact": "偏多",
+      "btcImpact": "中性",
       "ethImpact": "中性",
       "altcoinImpact": "間接影響風險偏好"
     },
@@ -41,9 +41,9 @@
       "altcoinImpact": "高槓桿幣種波動更大"
     },
     {
-      "headline": "鏈上指標：MVRV 0.8741，NUPL -0.144",
+      "headline": "鏈上指標：MVRV 0.8734，NUPL -0.1449",
       "source": "BGeometrics",
-      "summary": "Puell Multiple目前為0.5895。鏈上資料以日更或人工確認為主，重點是觀察長期估值溫度，不是短線追單訊號。",
+      "summary": "Puell Multiple目前為0.5977。鏈上資料以日更或人工確認為主，重點是觀察長期估值溫度，不是短線追單訊號。",
       "whyItMatters": "MVRV、NUPL與Puell可幫助判斷BTC週期溫度，避免只看價格做決策。",
       "btcImpact": "長期參考",
       "ethImpact": "間接參考",

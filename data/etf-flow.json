@@ -1,56 +1,56 @@
 {
-  "lastUpdated": "2026-12-18",
-  "source": "Farside-derived fund table (Hold My Bitcoin), cross-checked with Market Mood history",
+  "lastUpdated": "Not verified",
+  "source": "ETF data unavailable: ETF session is stale: 2026-12-18",
   "sourceUrl": "https://holdmybitcoin.com/etf-flows/",
   "secondarySourceUrl": "https://marketmood.lobbykit.net/spot-etf-flows/",
-  "status": "Bullish",
-  "totalDailyNetFlow": "+$12.6M",
-  "sevenDayNetFlow": "-$1140.4M",
-  "thirtyDayNetFlow": "-$7040.4M",
-  "streak": "1個交易日連續淨流入",
-  "interpretation": "2026-12-18 最近一個已核實美國交易日的ETF淨流量為+$12.6M。資金流可修訂，並非即時行情或投資建議。",
+  "status": "Unavailable",
+  "totalDailyNetFlow": "N/A",
+  "sevenDayNetFlow": "N/A",
+  "thirtyDayNetFlow": "N/A",
+  "streak": "N/A",
+  "interpretation": "ETF資金流暫無可核實的完整交易日資料，本站不提供當日資金流判斷。",
   "funds": [
     {
       "ticker": "IBIT",
       "issuer": "BlackRock",
-      "dailyFlow": "+$18.6M",
+      "dailyFlow": "N/A",
       "totalAum": "N/A",
-      "status": "Bullish"
+      "status": "Unavailable"
     },
     {
       "ticker": "FBTC",
       "issuer": "Fidelity",
-      "dailyFlow": "+$3.0M",
+      "dailyFlow": "N/A",
       "totalAum": "N/A",
-      "status": "Bullish"
+      "status": "Unavailable"
     },
     {
       "ticker": "TBIT",
       "issuer": "21Shares",
-      "dailyFlow": "$0.0M",
+      "dailyFlow": "N/A",
       "totalAum": "N/A",
-      "status": "Neutral"
+      "status": "Unavailable"
     },
     {
       "ticker": "BITB",
       "issuer": "Bitwise",
-      "dailyFlow": "$0.0M",
+      "dailyFlow": "N/A",
       "totalAum": "N/A",
-      "status": "Neutral"
+      "status": "Unavailable"
     },
     {
       "ticker": "GBTC",
       "issuer": "Grayscale",
-      "dailyFlow": "$0.0M",
+      "dailyFlow": "N/A",
       "totalAum": "N/A",
-      "status": "Neutral"
+      "status": "Unavailable"
     },
     {
       "ticker": "Others",
       "issuer": "其他發行商",
-      "dailyFlow": "-$9.0M",
+      "dailyFlow": "N/A",
       "totalAum": "N/A",
-      "status": "Bearish"
+      "status": "Unavailable"
     }
   ]
 }
