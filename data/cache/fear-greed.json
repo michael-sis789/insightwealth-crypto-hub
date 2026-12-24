@@ -1,10 +1,10 @@
 {
   "ok": true,
   "source": "Alternative.me Fear & Greed API",
-  "lastUpdated": "2026-12-23T04:44:35.720Z",
+  "lastUpdated": "2026-12-24T04:50:34.126Z",
   "value": {
-    "value": 10,
+    "value": 13,
     "classification": "Extreme Fear",
-    "timestamp": "2026-12-23T00:00:00.000Z"
+    "timestamp": "2026-12-24T00:00:00.000Z"
   }
 }
