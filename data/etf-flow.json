@@ -1,56 +1,56 @@
 {
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "source": "Farside-derived fund table (Hold My Bitcoin), cross-checked with Market Mood history",
   "sourceUrl": "https://holdmybitcoin.com/etf-flows/",
   "secondarySourceUrl": "https://marketmood.lobbykit.net/spot-etf-flows/",
   "status": "Bullish",
-  "totalDailyNetFlow": "+$19.8M",
-  "sevenDayNetFlow": "-$883.3M",
-  "thirtyDayNetFlow": "N/A",
-  "streak": "1個交易日連續淨流入",
-  "interpretation": "2026-12-23 最近一個已核實美國交易日的ETF淨流量為+$19.8M。資金流可修訂，並非即時行情或投資建議。",
+  "totalDailyNetFlow": "+$281.7M",
+  "sevenDayNetFlow": "-$350.8M",
+  "thirtyDayNetFlow": "-$6025.1M",
+  "streak": "2個交易日連續淨流入",
+  "interpretation": "2026-12-24 最近一個已核實美國交易日的ETF淨流量為+$281.7M。資金流可修訂，並非即時行情或投資建議。",
   "funds": [
     {
       "ticker": "IBIT",
       "issuer": "BlackRock",
-      "dailyFlow": "+$58.7M",
+      "dailyFlow": "+$135.7M",
       "totalAum": "N/A",
       "status": "Bullish"
     },
     {
       "ticker": "FBTC",
       "issuer": "Fidelity",
-      "dailyFlow": "+$5.1M",
+      "dailyFlow": "+$140.8M",
       "totalAum": "N/A",
       "status": "Bullish"
     },
     {
       "ticker": "TBIT",
       "issuer": "21Shares",
-      "dailyFlow": "-$8.6M",
+      "dailyFlow": "$0.0M",
       "totalAum": "N/A",
-      "status": "Bearish"
+      "status": "Neutral"
     },
     {
       "ticker": "BITB",
       "issuer": "Bitwise",
-      "dailyFlow": "+$3.3M",
+      "dailyFlow": "+$5.2M",
       "totalAum": "N/A",
       "status": "Bullish"
     },
     {
       "ticker": "GBTC",
       "issuer": "Grayscale",
-      "dailyFlow": "-$39.2M",
+      "dailyFlow": "$0.0M",
       "totalAum": "N/A",
-      "status": "Bearish"
+      "status": "Neutral"
     },
     {
       "ticker": "Others",
       "issuer": "其他發行商",
-      "dailyFlow": "+$0.5M",
+      "dailyFlow": "$0.0M",
       "totalAum": "N/A",
-      "status": "Bullish"
+      "status": "Neutral"
     }
   ]
 }
