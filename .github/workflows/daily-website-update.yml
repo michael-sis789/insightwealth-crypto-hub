@@ -4,6 +4,8 @@ on:
   schedule:
     # 08:00 Malaysia time (UTC+8) every day.
     - cron: "0 0 * * *"
+    # 23:00 Malaysia time Tuesday-Saturday, after the prior US session's ETF flows settle.
+    - cron: "0 15 * * 2-6"
   workflow_dispatch:
 
 permissions:
