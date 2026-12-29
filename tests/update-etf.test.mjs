@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildEtfData, parseFunds, parseHistory } from "../scripts/update-etf.mjs";
+import { buildEtfData, mergeHistory, parseFunds, parseHistory, parseRecentHistory } from "../scripts/update-etf.mjs";
 
 const tickers = ["IBIT", "FBTC", "BITB", "TBIT", "BTCO", "EZBC", "BRRR", "HODL", "BTCW", "MSBT", "GBTC", "BTC"];
 const dates = Array.from({ length: 30 }, (_, i) => new Date(Date.UTC(2026, 11, 10 - i)).toISOString().slice(0, 10));
@@ -32,4 +32,13 @@ test("rejects provider disagreement and stale sessions", () => {
   const history = parseHistory(historyHtml);
   assert.throws(() => buildEtfData(funds, [{ ...history[0], total: -40.0 }, ...history.slice(1)], new Date("2026-12-11T00:00:00Z")), /disagree/);
   assert.throws(() => buildEtfData(funds, history, new Date("2026-12-16T00:00:00Z")), /stale/);
+});
+
+test("uses a newer session only when the recent source agrees with established history", () => {
+  const history = parseHistory(historyHtml);
+  const recentHtml = '<table><thead><tr><th>Trading day</th><th>Bitcoin ETFs</th><th>Ethereum ETFs</th></tr></thead><tbody><tr><th><time datetime="2026-12-11">11 Dec 2026</time></th><td>+12.3M</td><td>0.0M</td></tr><tr><th><time datetime="2026-12-10">10 Dec 2026</time></th><td>−40.8M</td><td>0.0M</td></tr><tr><th><time datetime="2026-12-09">9 Dec 2026</time></th><td>0.0M</td><td>0.0M</td></tr><tr><th><time datetime="2026-12-08">8 Dec 2026</time></th><td>0.0M</td><td>0.0M</td></tr></tbody></table>';
+  const merged = mergeHistory(history, parseRecentHistory(recentHtml));
+  assert.deepEqual(merged[0], { date: "2026-12-11", total: 12.3 });
+  assert.equal(merged.length, history.length + 1);
+  assert.throws(() => mergeHistory(history, parseRecentHistory(recentHtml.replace("−40.8M", "−41.8M"))), /disagrees/);
 });

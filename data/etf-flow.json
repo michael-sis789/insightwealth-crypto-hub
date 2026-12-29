@@ -1,56 +1,56 @@
 {
-  "lastUpdated": "Not verified",
-  "source": "ETF data unavailable: ETF session is stale: 2026-12-24",
+  "lastUpdated": "2026-12-28",
+  "source": "Farside-derived fund table (Hold My Bitcoin), cross-checked with Finora and Market Mood history",
   "sourceUrl": "https://holdmybitcoin.com/etf-flows/",
-  "secondarySourceUrl": "https://marketmood.lobbykit.net/spot-etf-flows/",
-  "status": "Unavailable",
-  "totalDailyNetFlow": "N/A",
-  "sevenDayNetFlow": "N/A",
-  "thirtyDayNetFlow": "N/A",
-  "streak": "N/A",
-  "interpretation": "ETF資金流暫無可核實的完整交易日資料，本站不提供當日資金流判斷。",
+  "secondarySourceUrl": "https://finorabot.com/bitcoin-etf-flows/",
+  "status": "Bullish",
+  "totalDailyNetFlow": "+$147.8M",
+  "sevenDayNetFlow": "+$78.6M",
+  "thirtyDayNetFlow": "-$5593.2M",
+  "streak": "3個交易日連續淨流入",
+  "interpretation": "2026-12-28 最近一個已核實美國交易日的ETF淨流量為+$147.8M。資金流可修訂，並非即時行情或投資建議。",
   "funds": [
     {
       "ticker": "IBIT",
       "issuer": "BlackRock",
-      "dailyFlow": "N/A",
+      "dailyFlow": "+$78.1M",
       "totalAum": "N/A",
-      "status": "Unavailable"
+      "status": "Bullish"
     },
     {
       "ticker": "FBTC",
       "issuer": "Fidelity",
-      "dailyFlow": "N/A",
+      "dailyFlow": "+$67.6M",
       "totalAum": "N/A",
-      "status": "Unavailable"
+      "status": "Bullish"
     },
     {
       "ticker": "TBIT",
       "issuer": "21Shares",
-      "dailyFlow": "N/A",
+      "dailyFlow": "$0.0M",
       "totalAum": "N/A",
-      "status": "Unavailable"
+      "status": "Neutral"
     },
     {
       "ticker": "BITB",
       "issuer": "Bitwise",
-      "dailyFlow": "N/A",
+      "dailyFlow": "$0.0M",
       "totalAum": "N/A",
-      "status": "Unavailable"
+      "status": "Neutral"
     },
     {
       "ticker": "GBTC",
       "issuer": "Grayscale",
-      "dailyFlow": "N/A",
+      "dailyFlow": "$0.0M",
       "totalAum": "N/A",
-      "status": "Unavailable"
+      "status": "Neutral"
     },
     {
       "ticker": "Others",
       "issuer": "其他發行商",
-      "dailyFlow": "N/A",
+      "dailyFlow": "+$2.1M",
       "totalAum": "N/A",
-      "status": "Unavailable"
+      "status": "Bullish"
     }
   ]
 }

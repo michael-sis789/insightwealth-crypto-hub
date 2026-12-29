@@ -14,7 +14,7 @@ export default function EtfFlowPage() {
       <h1 className="mt-3 text-4xl font-black text-white">比特幣ETF資金流</h1>
       <p className="mt-3 max-w-3xl leading-7 text-slate-400">追蹤現貨Bitcoin ETF每日流入流出，觀察機構資金需求是否延續。</p>
       {data.status === "Unavailable" && <p className="mt-4 rounded-lg border border-amber-500/40 bg-amber-500/10 p-4 text-amber-200">目前沒有經核實的 ETF 資金流數據；下方數值暫不可用。</p>}
-      {data.status !== "Unavailable" && <p className="mt-4 text-sm text-slate-400">最新已核實美國交易日：{data.lastUpdated}。數據由 <a className="text-gold underline" href={data.sourceUrl}>Hold My Bitcoin</a> 提供，並與 <a className="text-gold underline" href={data.secondarySourceUrl}>Market Mood</a> 核對；兩者均依據 Farside Investors 資料。</p>}
+      {data.status !== "Unavailable" && <p className="mt-4 text-sm text-slate-400">最新已核實美國交易日：{data.lastUpdated}。基金資料由 <a className="text-gold underline" href={data.sourceUrl}>Hold My Bitcoin</a> 提供，並與 <a className="text-gold underline" href={data.secondarySourceUrl}>{data.secondarySourceUrl.includes("finorabot") ? "Finora" : "Market Mood"}</a> 核對。</p>}
       <AdSlot slotId="etf-top" format="horizontal" className="mt-8" />
       <section className="mt-8 grid gap-4 md:grid-cols-4">
         {[["Latest session net flow", data.totalDailyNetFlow], ["7-session net flow", data.sevenDayNetFlow], ["30-session net flow", data.thirtyDayNetFlow], ["Streak", data.streak]].map(([label, value]) => (

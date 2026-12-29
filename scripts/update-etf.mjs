@@ -5,6 +5,7 @@ import { load } from "cheerio";
 
 const FUNDS_URL = "https://holdmybitcoin.com/etf-flows/";
 const HISTORY_URL = "https://marketmood.lobbykit.net/spot-etf-flows/";
+const RECENT_URL = "https://finorabot.com/bitcoin-etf-flows/";
 const FILE = path.join(process.cwd(), "data", "etf-flow.json");
 const TICKERS = ["IBIT", "FBTC", "BITB", "TBIT", "BTCO", "EZBC", "BRRR", "HODL", "BTCW", "MSBT", "GBTC", "BTC"];
 const DISPLAY_TICKERS = ["IBIT", "FBTC", "TBIT", "BITB", "GBTC"];
@@ -61,7 +62,32 @@ export function parseHistory(html) {
   return rows;
 }
 
-export function buildEtfData(fundRows, history, now = new Date()) {
+export function parseRecentHistory(html) {
+  const $ = load(html);
+  const table = $("table").filter((_, el) => $(el).find("thead th").map((_, th) => $(th).text().trim()).get().join("|") === "Trading day|Bitcoin ETFs|Ethereum ETFs").first();
+  if (table.length !== 1) throw new Error("Recent ETF history table missing");
+  const rows = table.find("tbody tr").map((_, el) => {
+    const date = $(el).find("th time").attr("datetime");
+    const btc = $(el).find("td").first().text().trim();
+    if (!date || !/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error("Invalid recent ETF date");
+    return { date, total: amount(btc) };
+  }).get();
+  if (!rows.length || new Set(rows.map((row) => row.date)).size !== rows.length || rows.some((row, i) => i && row.date >= rows[i - 1].date)) throw new Error("Invalid recent ETF history order");
+  return rows;
+}
+
+export function mergeHistory(history, recent) {
+  const baseline = new Map(history.map((row) => [row.date, row.total]));
+  const overlaps = recent.filter((row) => baseline.has(row.date));
+  // Older sessions can be revised by either publisher; verify the latest
+  // seven shared sessions before accepting a newly published day.
+  if (overlaps.length < 3 || overlaps.slice(0, 7).some((row) => Math.abs(row.total - baseline.get(row.date)) > 0.15)) throw new Error("Recent ETF history disagrees with established history");
+  const newRows = recent.filter((row) => !baseline.has(row.date));
+  if (newRows.some((row) => row.date <= history[0].date)) throw new Error("Recent ETF history has gaps");
+  return [...newRows, ...history];
+}
+
+export function buildEtfData(fundRows, history, now = new Date(), secondaryUrl = HISTORY_URL) {
   if (fundRows.some((row, i) => i && row.date >= fundRows[i - 1].date)) throw new Error("ETF fund rows are not newest first");
   const historyIndex = history.findIndex((row) => fundRows.some((fund) => fund.date === row.date));
   if (historyIndex < 0) throw new Error("No finalized ETF session common to both sources");
@@ -83,9 +109,9 @@ export function buildEtfData(fundRows, history, now = new Date()) {
   funds.push({ ticker: "Others", issuer: "其他發行商", dailyFlow: money(others), totalAum: "N/A", status: signal(others) });
   return {
     lastUpdated: latest.date,
-    source: "Farside-derived fund table (Hold My Bitcoin), cross-checked with Market Mood history",
+    source: "Farside-derived fund table (Hold My Bitcoin), cross-checked with " + (secondaryUrl === RECENT_URL ? "Finora and Market Mood history" : "Market Mood history"),
     sourceUrl: FUNDS_URL,
-    secondarySourceUrl: HISTORY_URL,
+    secondarySourceUrl: secondaryUrl,
     status: signal(latest.total),
     totalDailyNetFlow: money(latest.total),
     sevenDayNetFlow: rollup(7),
@@ -123,8 +149,20 @@ async function main() {
   const previous = JSON.parse(await readFile(FILE, "utf8"));
   let data;
   try {
-    const [fundHtml, historyHtml] = await Promise.all([fetchHtml(FUNDS_URL), fetchHtml(HISTORY_URL)]);
-    data = buildEtfData(parseFunds(fundHtml), parseHistory(historyHtml));
+    const [fundHtml, historyHtml, recentHtml] = await Promise.all([fetchHtml(FUNDS_URL), fetchHtml(HISTORY_URL), fetchHtml(RECENT_URL).catch(() => null)]);
+    const funds = parseFunds(fundHtml);
+    const history = parseHistory(historyHtml);
+    let secondaryUrl = HISTORY_URL;
+    let verifiedHistory = history;
+    if (recentHtml) {
+      try {
+        verifiedHistory = mergeHistory(history, parseRecentHistory(recentHtml));
+        if (verifiedHistory[0].date > history[0].date) secondaryUrl = RECENT_URL;
+      } catch (error) {
+        console.warn("Recent ETF source unavailable: " + (error instanceof Error ? error.message : "unknown error"));
+      }
+    }
+    data = buildEtfData(funds, verifiedHistory, new Date(), secondaryUrl);
     console.log("Verified ETF session " + data.lastUpdated + ": " + data.totalDailyNetFlow);
   } catch (error) {
     data = unavailable(previous, error instanceof Error ? error.message : "unknown error");
