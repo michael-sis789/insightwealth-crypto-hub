@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "marketSentiment": "Bullish",
-  "bullScore": 81,
-  "summary": "今日BTC市場偏多，Bull Score為81/100。BTC現貨約$47,878，24h變化-2.67%，價格短線承壓；ETF資金流顯示+$147.8M，需要觀察是否延續。長期投資者可把重點放在DCA紀律、風險控制與避免追漲殺跌。",
+  "bullScore": 75,
+  "summary": "今日BTC市場偏多，Bull Score為75/100。BTC現貨約$48,262，24h變化+0.71%，價格短線偏強；ETF資金流顯示-$12.7M，需要觀察是否延續。長期投資者可把重點放在DCA紀律、風險控制與避免追漲殺跌。",
   "news": [
     {
-      "headline": "BTC現貨約$47,878，24h變化-2.67%",
+      "headline": "BTC現貨約$48,262，24h變化+0.71%",
       "source": "CoinGecko API",
-      "summary": "BTC 7日變化為+1.13%。短線價格只是一個溫度計，長期投資者更應觀察是否配合ETF資金流與市場情緒改善。",
+      "summary": "BTC 7日變化為+3.12%。短線價格只是一個溫度計，長期投資者更應觀察是否配合ETF資金流與市場情緒改善。",
       "whyItMatters": "價格是最直接的市場訊號，但單獨使用容易追漲殺跌，必須和情緒、資金流與槓桿資料一起看。",
-      "btcImpact": "中性偏空",
+      "btcImpact": "中性偏多",
       "ethImpact": "中性",
       "altcoinImpact": "分化"
     },
@@ -23,11 +23,11 @@
       "altcoinImpact": "分化"
     },
     {
-      "headline": "Bitcoin ETF最近已核實交易日（2026-12-28）淨流：+$147.8M",
+      "headline": "Bitcoin ETF最近已核實交易日（2026-12-29）淨流：-$12.7M",
       "source": "Farside-derived fund table (Hold My Bitcoin), cross-checked with Finora and Market Mood history",
-      "summary": "2026-12-28 最近一個已核實美國交易日的ETF淨流量為+$147.8M。資金流可修訂，並非即時行情或投資建議。 交易日資料每日核對，不當作即時交易訊號。",
+      "summary": "2026-12-29 最近一個已核實美國交易日的ETF淨流量為-$12.7M。資金流可修訂，並非即時行情或投資建議。 交易日資料每日核對，不當作即時交易訊號。",
       "whyItMatters": "ETF資金流是本輪BTC需求端的重要觀察點，能反映機構資金是否持續進場。",
-      "btcImpact": "偏多",
+      "btcImpact": "偏空",
       "ethImpact": "中性",
       "altcoinImpact": "間接影響風險偏好"
     },
