@@ -46,5 +46,117 @@
     ],
     "source": "Insight Wealth weekly ETF review workflow",
     "sourceUrl": "https://insightwealth.live/bitcoin-etf-flow"
+  },
+  {
+    "date": "2027-01-27",
+    "title": "FOMC利率決議與主席記者會",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "聯準會利率決議、點陣圖或主席措辭可能影響美元流動性、風險資產估值與BTC短期波動。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "Federal Reserve FOMC calendar",
+    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+    "date": "2027-03-17",
+    "title": "FOMC利率決議與主席記者會",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "聯準會利率決議、點陣圖或主席措辭可能影響美元流動性、風險資產估值與BTC短期波動。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "Federal Reserve FOMC calendar",
+    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+    "date": "2027-04-28",
+    "title": "FOMC利率決議與主席記者會",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "聯準會利率決議、點陣圖或主席措辭可能影響美元流動性、風險資產估值與BTC短期波動。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "Federal Reserve FOMC calendar",
+    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+    "date": "2027-06-09",
+    "title": "FOMC利率決議與主席記者會",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "聯準會利率決議、點陣圖或主席措辭可能影響美元流動性、風險資產估值與BTC短期波動。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "Federal Reserve FOMC calendar",
+    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+    "date": "2027-07-28",
+    "title": "FOMC利率決議與主席記者會",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "聯準會利率決議、點陣圖或主席措辭可能影響美元流動性、風險資產估值與BTC短期波動。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "Federal Reserve FOMC calendar",
+    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+    "date": "2027-09-15",
+    "title": "FOMC利率決議與主席記者會",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "聯準會利率決議、點陣圖或主席措辭可能影響美元流動性、風險資產估值與BTC短期波動。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "Federal Reserve FOMC calendar",
+    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+    "date": "2027-10-27",
+    "title": "FOMC利率決議與主席記者會",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "聯準會利率決議、點陣圖或主席措辭可能影響美元流動性、風險資產估值與BTC短期波動。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "Federal Reserve FOMC calendar",
+    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+    "date": "2027-11-17",
+    "title": "FOMC利率決議與主席記者會",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "聯準會利率決議、點陣圖或主席措辭可能影響美元流動性、風險資產估值與BTC短期波動。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "Federal Reserve FOMC calendar",
+    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   }
 ]

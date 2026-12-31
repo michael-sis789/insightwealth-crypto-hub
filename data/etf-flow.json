@@ -1,8 +1,8 @@
 {
   "lastUpdated": "2026-12-30",
-  "source": "Farside-derived fund table (Hold My Bitcoin), cross-checked with Finora and Market Mood history",
+  "source": "Farside-derived fund table (Hold My Bitcoin), cross-checked with Market Mood history",
   "sourceUrl": "https://holdmybitcoin.com/etf-flows/",
-  "secondarySourceUrl": "https://finorabot.com/bitcoin-etf-flows/",
+  "secondarySourceUrl": "https://marketmood.lobbykit.net/spot-etf-flows/",
   "status": "Bullish",
   "totalDailyNetFlow": "+$53.2M",
   "sevenDayNetFlow": "+$195.9M",
