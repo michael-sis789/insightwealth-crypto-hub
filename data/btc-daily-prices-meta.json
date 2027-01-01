@@ -1,11 +1,10 @@
 {
-  "lastUpdated": "2026-12-31T21:10:18.688Z",
+  "lastUpdated": "2027-01-01T05:18:27.379Z",
   "source": "CoinGecko",
   "sourceUrl": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart",
   "updateFrequency": "Daily cached update",
-  "count": 547,
+  "count": 548,
   "from": "2025-07-03",
-  "to": "2026-12-31",
-  "added": 0,
-  "note": "No missing dates detected."
+  "to": "2027-01-01",
+  "added": 1
 }

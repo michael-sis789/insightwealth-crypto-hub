@@ -62,6 +62,34 @@
     "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   },
   {
+    "date": "2027-01-28",
+    "title": "美國PCE / Personal Income公布",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "Personal Income and Outlays, December 2026。PCE通膨與個人收入會影響市場對Fed政策路徑與風險資產流動性的預期。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "U.S. Bureau of Economic Analysis release schedule",
+    "sourceUrl": "https://www.bea.gov/news/schedule"
+  },
+  {
+    "date": "2027-02-25",
+    "title": "美國PCE / Personal Income公布",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "Personal Income and Outlays, January 2027。PCE通膨與個人收入會影響市場對Fed政策路徑與風險資產流動性的預期。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "U.S. Bureau of Economic Analysis release schedule",
+    "sourceUrl": "https://www.bea.gov/news/schedule"
+  },
+  {
     "date": "2027-03-17",
     "title": "FOMC利率決議與主席記者會",
     "category": "Macro",
@@ -74,6 +102,20 @@
     ],
     "source": "Federal Reserve FOMC calendar",
     "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+    "date": "2027-03-31",
+    "title": "美國PCE / Personal Income公布",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "Personal Income and Outlays, February 2027。PCE通膨與個人收入會影響市場對Fed政策路徑與風險資產流動性的預期。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "U.S. Bureau of Economic Analysis release schedule",
+    "sourceUrl": "https://www.bea.gov/news/schedule"
   },
   {
     "date": "2027-04-28",
@@ -90,6 +132,34 @@
     "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   },
   {
+    "date": "2027-04-29",
+    "title": "美國PCE / Personal Income公布",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "Personal Income and Outlays, March 2027。PCE通膨與個人收入會影響市場對Fed政策路徑與風險資產流動性的預期。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "U.S. Bureau of Economic Analysis release schedule",
+    "sourceUrl": "https://www.bea.gov/news/schedule"
+  },
+  {
+    "date": "2027-05-27",
+    "title": "美國PCE / Personal Income公布",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "Personal Income and Outlays, April 2027。PCE通膨與個人收入會影響市場對Fed政策路徑與風險資產流動性的預期。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "U.S. Bureau of Economic Analysis release schedule",
+    "sourceUrl": "https://www.bea.gov/news/schedule"
+  },
+  {
     "date": "2027-06-09",
     "title": "FOMC利率決議與主席記者會",
     "category": "Macro",
@@ -102,6 +172,20 @@
     ],
     "source": "Federal Reserve FOMC calendar",
     "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+    "date": "2027-06-25",
+    "title": "美國PCE / Personal Income公布",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "Personal Income and Outlays, May 2027。PCE通膨與個人收入會影響市場對Fed政策路徑與風險資產流動性的預期。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "U.S. Bureau of Economic Analysis release schedule",
+    "sourceUrl": "https://www.bea.gov/news/schedule"
   },
   {
     "date": "2027-07-28",
@@ -118,6 +202,34 @@
     "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   },
   {
+    "date": "2027-07-29",
+    "title": "美國PCE / Personal Income公布",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "Personal Income and Outlays, June 2027。PCE通膨與個人收入會影響市場對Fed政策路徑與風險資產流動性的預期。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "U.S. Bureau of Economic Analysis release schedule",
+    "sourceUrl": "https://www.bea.gov/news/schedule"
+  },
+  {
+    "date": "2027-08-25",
+    "title": "美國PCE / Personal Income公布",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "Personal Income and Outlays, July 2027。PCE通膨與個人收入會影響市場對Fed政策路徑與風險資產流動性的預期。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "U.S. Bureau of Economic Analysis release schedule",
+    "sourceUrl": "https://www.bea.gov/news/schedule"
+  },
+  {
     "date": "2027-09-15",
     "title": "FOMC利率決議與主席記者會",
     "category": "Macro",
@@ -130,6 +242,20 @@
     ],
     "source": "Federal Reserve FOMC calendar",
     "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+    "date": "2027-09-30",
+    "title": "美國PCE / Personal Income公布",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "Personal Income and Outlays, August 2027。PCE通膨與個人收入會影響市場對Fed政策路徑與風險資產流動性的預期。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "U.S. Bureau of Economic Analysis release schedule",
+    "sourceUrl": "https://www.bea.gov/news/schedule"
   },
   {
     "date": "2027-10-27",
@@ -146,6 +272,20 @@
     "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   },
   {
+    "date": "2027-10-28",
+    "title": "美國PCE / Personal Income公布",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "Personal Income and Outlays, September 2027。PCE通膨與個人收入會影響市場對Fed政策路徑與風險資產流動性的預期。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "U.S. Bureau of Economic Analysis release schedule",
+    "sourceUrl": "https://www.bea.gov/news/schedule"
+  },
+  {
     "date": "2027-11-17",
     "title": "FOMC利率決議與主席記者會",
     "category": "Macro",
@@ -158,5 +298,33 @@
     ],
     "source": "Federal Reserve FOMC calendar",
     "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+    "date": "2027-11-24",
+    "title": "美國PCE / Personal Income公布",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "Personal Income and Outlays, October 2027。PCE通膨與個人收入會影響市場對Fed政策路徑與風險資產流動性的預期。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "U.S. Bureau of Economic Analysis release schedule",
+    "sourceUrl": "https://www.bea.gov/news/schedule"
+  },
+  {
+    "date": "2027-12-22",
+    "title": "美國PCE / Personal Income公布",
+    "category": "Macro",
+    "impact": "high",
+    "explanation": "Personal Income and Outlays, November 2027。PCE通膨與個人收入會影響市場對Fed政策路徑與風險資產流動性的預期。",
+    "assets": [
+      "BTC",
+      "ETH",
+      "US Stocks"
+    ],
+    "source": "U.S. Bureau of Economic Analysis release schedule",
+    "sourceUrl": "https://www.bea.gov/news/schedule"
   }
 ]
